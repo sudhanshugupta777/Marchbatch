@@ -5,7 +5,7 @@ public class gitprojecttransferclass {
 	public void sudhanshu()
 	{
 
-	System.out.println("this is a new class");
+	System.out.println("this is a git test class");
 
 	}
 	
